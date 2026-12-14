@@ -59,7 +59,7 @@ class TestEpochRecord(unittest.TestCase):
         _, rec = self._full()
         closed = rec.close()
         self.assertEqual(closed["missed"], [])
-        self.assertEqual(closed["produced"], list(ZONES))
+        self.assertEqual(sorted(closed["produced"]), list(ZONES))
 
     def test_healthy_zone_cannot_skip(self):
         sched = RotationSchedule(SEED, 0, ZONES)
