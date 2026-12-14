@@ -1,0 +1,12 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "all-to-all-rotation"
+version = "0.1.0"
+description = "Rung 8 of the QCCD-native chain: producing duty rotates through every zone, one permutation per epoch."
+requires-python = ">=3.10"
+
+[tool.setuptools.packages.find]
+include = ["all_to_all_rotation*"]
